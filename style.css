@@ -1,0 +1,38 @@
+/* HERO con imagen de fondo */
+.hero {
+  background: url("./IMG/portada.webp") no-repeat center center/cover;
+}
+
+.sombra-texto {
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+/* transición suave para navbar */
+#navbar {
+  transition: background-color 0.4s ease, backdrop-filter 0.4s ease, padding 0.4s ease;
+  padding: 1rem 0; /* altura inicial */
+}
+
+#tituloNav {
+  transition: font-size 0.4s ease, opacity 0.4s ease; 
+  font-size: 1.5rem; /* tamaño inicial */
+}
+
+/* #navbar.scrolled*/
+#navbar.scrolled {
+  background-color: rgba(0, 0, 0, 0.7) !important; 
+  backdrop-filter: blur(6px); /* efecto*/
+  -webkit-backdrop-filter: blur(6px);
+  padding: 0.4rem 0; /* se achica al hacer scroll */
+}
+
+#navbar.scrolled #tituloNav {
+  font-size: 1.2rem; /* se reduce al hacer scroll */
+}
+
+/* Video fullscreen con recorte */
+.video-fullscreen {
+            /* ocupa toda la altura de la ventana */
+  object-fit: cover;          /* recorta manteniendo proporciones */
+  border: none;
+}
